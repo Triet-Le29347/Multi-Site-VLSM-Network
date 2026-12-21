@@ -1,0 +1,248 @@
+============================================================
+  NY-PC OUTPUT
+============================================================
+
+Microsoft Windows [Version 10.0.19045.4894]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\UserNYPC>time
+The current time is: 18:56:19.96
+Enter the new time:
+
+C:\Users\UserNYPC>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   IPv4 Address. . . . . . . . . . . : 10.99.27.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.128
+   Default Gateway . . . . . . . . . : 10.99.27.126
+
+
+C:\Users\UserNYPC>ping 10.99.27.129
+
+Pinging 10.99.27.129 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Reply from 10.99.27.129: bytes=32 time=2ms TTL=126
+Reply from 10.99.27.129: bytes=32 time=3ms TTL=126
+
+Ping statistics for 10.99.27.129:
+    Packets: Sent = 4, Received = 2, Lost = 2 (50% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 3ms, Average = 2ms
+
+C:\Users\UserNYPC>ping 10.99.27.129
+
+Pinging 10.99.27.129 with 32 bytes of data:
+Reply from 10.99.27.129: bytes=32 time=4ms TTL=126
+Reply from 10.99.27.129: bytes=32 time=3ms TTL=126
+Reply from 10.99.27.129: bytes=32 time=4ms TTL=126
+Reply from 10.99.27.129: bytes=32 time=3ms TTL=126
+
+Ping statistics for 10.99.27.129:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 4ms, Average = 3ms
+
+C:\Users\UserNYPC>ping 10.99.27.189
+
+Pinging 10.99.27.189 with 32 bytes of data:
+Request timed out.
+Reply from 10.99.27.189: bytes=32 time=1ms TTL=252
+Reply from 10.99.27.189: bytes=32 time=1ms TTL=252
+Reply from 10.99.27.189: bytes=32 time=1ms TTL=252
+
+Ping statistics for 10.99.27.189:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+
+C:\Users\UserNYPC>ping 10.99.27.189
+
+Pinging 10.99.27.189 with 32 bytes of data:
+Reply from 10.99.27.189: bytes=32 time=1ms TTL=252
+Reply from 10.99.27.189: bytes=32 time=1ms TTL=252
+Reply from 10.99.27.189: bytes=32 time=1ms TTL=252
+Reply from 10.99.27.189: bytes=32 time=1ms TTL=252
+
+Ping statistics for 10.99.27.189:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+
+C:\Users\UserNYPC>ping 10.99.27.190
+
+Pinging 10.99.27.190 with 32 bytes of data:
+Request timed out.
+Reply from 10.99.27.190: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.190: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.190: bytes=32 time<1ms TTL=254
+
+Ping statistics for 10.99.27.190:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\UserNYPC>ping 10.99.27.190
+
+Pinging 10.99.27.190 with 32 bytes of data:
+Reply from 10.99.27.190: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.190: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.190: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.190: bytes=32 time<1ms TTL=254
+
+Ping statistics for 10.99.27.190:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\UserNYPC>ping 10.99.27.209
+
+Pinging 10.99.27.209 with 32 bytes of data:
+Reply from 10.99.27.209: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.209: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.209: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.209: bytes=32 time<1ms TTL=254
+
+Ping statistics for 10.99.27.209:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\UserNYPC>ping 10.99.27.210
+
+Pinging 10.99.27.210 with 32 bytes of data:
+Reply from 10.99.27.210: bytes=32 time<1ms TTL=255
+Reply from 10.99.27.210: bytes=32 time<1ms TTL=255
+Reply from 10.99.27.210: bytes=32 time<1ms TTL=255
+Reply from 10.99.27.210: bytes=32 time<1ms TTL=255
+
+Ping statistics for 10.99.27.210:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\UserNYPC>ping 10.99.27.126
+
+Pinging 10.99.27.126 with 32 bytes of data:
+Reply from 10.99.27.126: bytes=32 time<1ms TTL=255
+Reply from 10.99.27.126: bytes=32 time<1ms TTL=255
+Reply from 10.99.27.126: bytes=32 time<1ms TTL=255
+Reply from 10.99.27.126: bytes=32 time<1ms TTL=255
+
+Ping statistics for 10.99.27.126:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\UserNYPC>ping 10.99.27.213
+
+Pinging 10.99.27.213 with 32 bytes of data:
+Reply from 10.99.27.213: bytes=32 time<1ms TTL=255
+Reply from 10.99.27.213: bytes=32 time<1ms TTL=255
+Reply from 10.99.27.213: bytes=32 time<1ms TTL=255
+Reply from 10.99.27.213: bytes=32 time<1ms TTL=255
+
+Ping statistics for 10.99.27.213:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\UserNYPC>ping 10.99.27.125
+
+Pinging 10.99.27.125 with 32 bytes of data:
+Request timed out.
+Reply from 10.99.27.125: bytes=32 time=1ms TTL=254
+Reply from 10.99.27.125: bytes=32 time=1ms TTL=254
+Reply from 10.99.27.125: bytes=32 time=1ms TTL=254
+
+Ping statistics for 10.99.27.125:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+
+C:\Users\UserNYPC>ping 10.99.27.125
+
+Pinging 10.99.27.125 with 32 bytes of data:
+Reply from 10.99.27.125: bytes=32 time=1ms TTL=254
+Reply from 10.99.27.125: bytes=32 time=1ms TTL=254
+Reply from 10.99.27.125: bytes=32 time=1ms TTL=254
+Reply from 10.99.27.125: bytes=32 time=1ms TTL=254
+
+Ping statistics for 10.99.27.125:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+
+C:\Users\UserNYPC>ping 10.99.27.214
+
+Pinging 10.99.27.214 with 32 bytes of data:
+Request timed out.
+Reply from 10.99.27.214: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.214: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.214: bytes=32 time<1ms TTL=254
+
+Ping statistics for 10.99.27.214:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\UserNYPC>ping 10.99.27.214
+
+Pinging 10.99.27.214 with 32 bytes of data:
+Reply from 10.99.27.214: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.214: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.214: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.214: bytes=32 time<1ms TTL=254
+
+Ping statistics for 10.99.27.214:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\UserNYPC>ping 10.99.27.206
+
+Pinging 10.99.27.206 with 32 bytes of data:
+Reply from 10.99.27.206: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.206: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.206: bytes=32 time<1ms TTL=254
+Reply from 10.99.27.206: bytes=32 time<1ms TTL=254
+
+Ping statistics for 10.99.27.206:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\UserNYPC>ping 10.99.27.205
+
+Pinging 10.99.27.205 with 32 bytes of data:
+Reply from 10.99.27.205: bytes=32 time=1ms TTL=252
+Reply from 10.99.27.205: bytes=32 time=1ms TTL=252
+Reply from 10.99.27.205: bytes=32 time=1ms TTL=252
+Reply from 10.99.27.205: bytes=32 time=1ms TTL=252
+
+Ping statistics for 10.99.27.205:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+
+C:\Users\UserNYPC>ping 10.99.27.193
+
+Pinging 10.99.27.193 with 32 bytes of data:
+Reply from 10.99.27.193: bytes=32 time=4ms TTL=126
+Reply from 10.99.27.193: bytes=32 time=2ms TTL=126
+Reply from 10.99.27.193: bytes=32 time=2ms TTL=126
+Reply from 10.99.27.193: bytes=32 time=10ms TTL=126
+
+Ping statistics for 10.99.27.193:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 10ms, Average = 4ms
+
+C:\Users\UserNYPC>time
+The current time is: 19:04:07.50
+Enter the new time:
