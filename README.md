@@ -91,11 +91,12 @@ From a PC at each site, I ran `ipconfig` and pinged every router interface, swit
 - Network testing and troubleshooting with `ping` and `ipconfig`
 - Technical documentation and teamwork
 
-## Repository Contents
+## Files
 
-```
-/docs      VLSM spreadsheet (HL4-VLSM.xlsx)
-/configs   Router and switch outputs (sanitized)
-/tests     Ping and ipconfig output from LA-PC, NY-PC, MIA-PC
-README.md
-```
+| Folder | Contents |
+|---|---|
+| [docs](docs/) | VLSM spreadsheet |
+| [configs](configs/) | Router routing tables and interface status, switch configs (trimmed for readability, passwords and certificates removed) |
+| [tests](tests/) | `ipconfig` and `ping` output from each site's PC |
+
+Quick links: [LA router](configs/LA-RTR.txt) | [NY router](configs/NY-RTR.txt) | [MIA router](configs/MIA-RTR.txt) | [LA switch](configs/LA-SWI.txt) | [NY switch](configs/NY-SWI.txt) | [MIA switch](configs/MIA-SWI.txt)
