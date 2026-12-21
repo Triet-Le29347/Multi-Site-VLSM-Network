@@ -16,9 +16,7 @@ Completed with three classmates. I took the lead on:
 - Writing the static routes
 - Running connectivity tests and troubleshooting failed pings
 - Compiling the final documentation
-
-*(Delete any line that isn't true for you.)*
-
+- 
 ## Overview
 
 Each site needed a LAN sized for its host count, and the sites are linked by two point-to-point WAN links. The goal was to plan the addressing, configure the devices, and prove every site could reach every other site.
